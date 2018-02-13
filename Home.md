@@ -9,7 +9,7 @@
 * Circle CIによる自動テストが走るので、テスト終了を待つ (3分程度、失敗の場合は管理者に連絡)
 * masterブランチへマージ (Merge pull requestをクリック)
 * 本番反映を待つ(3分ぐらい)
-* 反映されない場合、CloudFrontのキャッシュを削除 (作業は管理者に連絡 - [キャッシュクリア](https://github.com/wbawakate/wbawakate.jp/wiki/cache)
+* 反映されない場合、CloudFrontのキャッシュを削除 (作業は管理者に連絡 - [キャッシュクリア](https://github.com/wbawakate/wbawakate.jp/wiki/cache))
 
 ### Webサイト構成
 AWS S3 + CloudFront + Route 53
