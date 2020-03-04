@@ -1,4 +1,4 @@
-# メンバーページ編集
+# メンバーページ編集(管理者用)
 変更したい項目種：
 * Membersページの変更([webのここ](https://wbawakate.jp/member/))
 * 個人の紹介ページの変更([webのここ](https://wbawakate.jp/member/yagi-takuma/))
