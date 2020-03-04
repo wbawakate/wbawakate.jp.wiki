@@ -1,7 +1,7 @@
-# メンバー書き換えor追加
-変更したい内容：
-* Membersの変更([webのここ](https://wbawakate.jp/member/))
-* 個人の紹介部分の変更([webのここ](https://wbawakate.jp/member/yagi-takuma/))
+# メンバーページ編集
+変更したい項目種：
+* Membersページの変更([webのここ](https://wbawakate.jp/member/))
+* 個人の紹介ページの変更([webのここ](https://wbawakate.jp/member/yagi-takuma/))
 
 # [ Membersの変更 ]
 すること：
