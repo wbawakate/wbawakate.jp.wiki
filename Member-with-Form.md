@@ -1,4 +1,4 @@
-## Formで作成されたデータをとってくる方法
+## Formによって作成されたデータをとってくる方法
 1. [スプレットシート1](https://docs.google.com/spreadsheets/d/16V76X-G6x0jueJD10eorepsGIKnn_pkiUMv3HGsjlOg/edit#gid=1727926107)に行く。
 2. wbaのアカウントでログインする(admin@wbawakate.jp)。
 3. ダウンロードしたい行のステースを「0: フォーム入力済」に変更。
